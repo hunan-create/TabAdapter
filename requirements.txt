@@ -1,0 +1,16 @@
+# Library
+torch>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+
+# Reproduction of the paper: downstream model, encoders, raw-data preprocessing
+tabicl>=2.0
+transformers>=4.35
+timm>=0.9
+torchvision>=0.16
+pillow
+pandas>=2.0
+pyarrow>=14
+
+# Tests
+pytest>=7.0

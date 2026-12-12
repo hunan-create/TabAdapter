@@ -1,0 +1,7 @@
+include LICENSE
+include README.md
+include requirements.txt
+recursive-include reproduce *.py *.npz *.md
+recursive-include examples *.py
+recursive-include tests *.py
+global-exclude __pycache__ *.py[cod]
